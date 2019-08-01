@@ -6,7 +6,7 @@ To connect to WiFi over command line:
 connmanctl
 ```
 
-1. Enable WiFi and scan for access points. Wait for a response from the program before performing additional commands. Scanning and connecting take some time.
+2. Enable WiFi and scan for access points. Wait for a response from the program before performing additional commands. Scanning and connecting take some time.
 
 ```
 connmanctl> enable wifi
@@ -15,7 +15,7 @@ connmanctl> scan wifi
 Scan completed for wifi
 ```
 
-1. List access points and connect to the "service" matching your Wifi SSID. Tab autocomplete works on service names.
+3. List access points and connect to the "service" matching your Wifi SSID. Tab autocomplete works on service names.
 
 ```
 connmanctl> services
